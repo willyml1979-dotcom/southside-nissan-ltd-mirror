@@ -1,6 +1,6 @@
 # Southside Nissan Ltd.
 
- dealership in Vancouver. AI-readable inventory mirror, about 1334 vehicles.
+ dealership in Vancouver. AI-readable inventory mirror, about 1331 vehicles.
 
 - Official website: https://www.southsidenissan.ca/en
 - Used vehicles: https://willyml1979-dotcom.github.io/southside-nissan-ltd-mirror/used/
